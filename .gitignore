@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs (local testing)
+*.log
+
+# Environment / secrets
+.env
+.env.*
+credentials.*
+*.pem
+*.key
+*.pfx
+
+# Terraform (if used for deployment)
+.terraform/
+*.tfstate
+*.tfstate.backup
